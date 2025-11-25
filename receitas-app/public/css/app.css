@@ -1,0 +1,41 @@
+body {
+    background: #f3f3f3;
+    font-family: Arial, sans-serif;
+     align-items: center;     
+    }
+
+
+header{ 
+    background: #ff7f3f;
+    padding: 10px;
+    color: white;
+    display: flex;   
+    align-items: center;
+    
+}
+.slogam{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+
+section{
+     color: darkblue;
+     text-align: center;
+  
+}
+
+body {
+    background: #f3f3f3;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    background: #ff7f3f;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
