@@ -1,0 +1,185 @@
+/* ===== FUNDO DA PÁGINA ===== */
+body {
+    background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TÍTULO ===== */
+h2 {
+    color: #4e6b4e;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* ===== FORMULÁRIOS ===== */
+form div {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 500;
+    color: #5d4037;
+}
+
+/* ===== INPUTS ===== */
+input, select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #c8e6c9;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #81c784;
+    box-shadow: 0 0 5px rgba(129, 199, 132, 0.4);
+}
+
+/* ===== BOTÕES ===== */
+button {
+    background-color: #81c784;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+button:hover {
+    background-color: #66bb6a;
+    transform: translateY(-2px);
+}
+
+/* ===== BOTÃO FINALIZAR ===== */
+form:last-of-type button {
+    background-color: #6d4c41;
+}
+
+form:last-of-type button:hover {
+    background-color: #5d4037;
+}
+
+/* ===== TABELA ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: #fafafa;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #a5d6a7;
+    color: #3e2723;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f8e9;
+}
+
+tbody tr:hover {
+    background-color: #e0f2f1;
+    transition: 0.3s;
+}
+
+/* ===== BOTÃO EXCLUIR ===== */
+td form button {
+    background-color: #bcaaa4;
+    padding: 6px 10px;
+}
+
+td form button:hover {
+    background-color: #a1887f;
+}
+
+/* ===== SUBTOTAL ===== */
+strong {
+    font-size: 18px;
+    color: #4e342e;
+}
+
+/* ===== ALERTAS ===== */
+.alert {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.alert-danger {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.alert-success {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+/* ===== ÁREA DE PAGAMENTO ===== */
+.pagamento-box {
+    margin-top: 25px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f1f8e9, #ffffff);
+    border: 1px solid #c8e6c9;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.pagamento-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+.pagamento-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #4e342e;
+}
+
+.pagamento-box input,
+.pagamento-box select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #a5d6a7;
+    background-color: #ffffff;
+}
+
+.pagamento-box input:focus,
+.pagamento-box select:focus {
+    border-color: #66bb6a;
+    box-shadow: 0 0 6px rgba(102, 187, 106, 0.4);
+}
+
+/* ===== CAMPO TROCO ===== */
+.troco-box {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #2e7d32;
+}

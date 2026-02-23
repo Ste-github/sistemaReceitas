@@ -13,16 +13,17 @@ return new class extends Migration
      */
     public function up()
     {
+        //criar esquema
         Schema::create('registro', function (Blueprint $table){
                     $table->increments('id');
                     $table->text('receita');
-                    $table->float('quantidade');
+                    $table->text('quantidade');
                     $table->text('medidas');
                     $table->text('ingredientes');
                     $table->longText('preparo');
                     $table->timestamps();
         });
-    }
+    }//fim do up
 
     /**
      * Reverse the migrations.
@@ -32,5 +33,5 @@ return new class extends Migration
     public function down()
     {
         Schema::dropIfExists('registro');
-    }
+    }//fim do down
 };

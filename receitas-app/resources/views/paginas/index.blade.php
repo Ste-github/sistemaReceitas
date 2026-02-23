@@ -1,24 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/css/app.css">
-</head>
-<body>
-    <header>
-           
-    <h1 class="slogam">Sabores que inspiram, receitas que encantam</h1>
-    </header>
+<x-layout titulo="Bem Vindo!">
+    <form action="/login" method="GET"></form>
+        <link rel="stylesheet" href="css/login.css">
 
-    <section>
-        <x-layout titulo="Cadastre aqui suas Receitas">
+        <div class="top-bar"></div>
 
-        <a class="btn btn-primary" href="cadastrar">Cadastrar</a>
-        <a class="btn btn-primary" href="consultar">Consultar</a>
-        </x-layout>
-    </section>
-  
-</body>
-</html>
+        <div class="container">
+            <div class="login-box">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/263/263142.png" alt="Carrinho">
+                        <h1> Vini Sucos & Café  </h1>
+                <form method="POST" action="">
+                    @csrf
+
+                <div class="login-group">
+                    <i class="bi bi-person"></i>
+                    <input type="text" name="nomeUsuario" placeholder="Usuário" required>
+                </div>
+
+                <div class="login-group">
+                    <i class="bi bi-lock"></i>
+                    <input type="password" name="senha" placeholder="Insira sua senha" required>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    <i class="bi bi-box-arrow-in-right"></i> Entrar
+                </button>
+
+                </form>
+
+                <div class="cadastre-se">
+                    <a href="/cadLogin">Primeiro acesso? Cadastre-se aqui!</a>
+                </div>
+
+            </div>
+        </div>
+    </form>
+</x-layout>
